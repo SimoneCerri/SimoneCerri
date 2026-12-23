@@ -35,7 +35,7 @@ By day I keep a real manufacturing ERP alive: refactoring PHP and high-volume My
     <td width="50%" valign="top">
       <a href="https://personal-portfolio-nine-phi-49.vercel.app"><img src="assets/img/projects/portfolio.webp" alt="Developer portfolio"></a><br>
       <b>Developer portfolio</b> · <a href="https://personal-portfolio-nine-phi-49.vercel.app">live</a><br>
-      69 projects inside a broken CRT terminal. Next.js 16, three languages, 100 on PageSpeed mobile.
+      68 projects inside a broken CRT terminal. Next.js 16, three languages, 100 on PageSpeed mobile.
     </td>
   </tr>
   <tr>
