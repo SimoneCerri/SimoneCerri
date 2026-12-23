@@ -35,7 +35,7 @@ Di giorno tengo in vita un vero ERP di produzione: refactoring di PHP e di MySQL
     <td width="50%" valign="top">
       <a href="https://personal-portfolio-nine-phi-49.vercel.app/it"><img src="assets/img/projects/portfolio.webp" alt="Portfolio"></a><br>
       <b>Portfolio</b> · <a href="https://personal-portfolio-nine-phi-49.vercel.app/it">online</a><br>
-      69 progetti dentro un terminale CRT guasto. Next.js 16, tre lingue, 100 su PageSpeed mobile.
+      68 progetti dentro un terminale CRT guasto. Next.js 16, tre lingue, 100 su PageSpeed mobile.
     </td>
   </tr>
   <tr>
